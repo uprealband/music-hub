@@ -220,6 +220,23 @@
       "releaseDate": "",
       "featured": false,
       "tag": ""
+    },
+    {
+      "id": "slamet-kentjur-kangen-campur-sari-gig-mode",
+      "type": "music",
+      "title": "Kangen Campur Sari",
+      "artist": "Slamet Kentjur",
+      "album": "GIG MODE",
+      "year": "2026",
+      "genre": "Campur Sari",
+      "version": "GIG MODE Campur Sari (Rindu - Uprealband)",
+      "universe": "GIG MODE",
+      "cover": "https://raw.githubusercontent.com/uprealband/perjalanan-band-indie/main/artwork/slamet-kentjur-kangen-campur-sari-cover-rindu-uprealband-slamet-kentjur-kangen-campur-sari-cover-rindu-uprealband.jpg",
+      "audio": "https://raw.githubusercontent.com/uprealband/perjalanan-band-indie/main/archive/2026/audio/Slamet%20Kentjur%20-%20Kangen%20Campur%20Sari%20%28Cover%20Rindu%20Uprealband%29.mp3",
+      "duration": "4:41",
+      "releaseDate": "2026-01-01",
+      "featured": false,
+      "tag": "GIG MODE"
     }
   ],
   "stories": [
